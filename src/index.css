@@ -1,0 +1,18 @@
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&display=swap');
+@import "tailwindcss";
+
+/* Sahi Syntax: Variant ke baad space aur bracket ka dhyan rakhein */
+@variant dark (&:where(.dark, .dark *));
+
+@theme {
+    --color-primary: #5044E5;
+}
+
+/* Global styles ko @theme ke bahar ya @layer base mein rakhte hain */
+@layer base {
+    * {
+        font-family: "Manrope", sans-serif;
+        font-weight: 500;
+        cursor: none;
+    }
+}
